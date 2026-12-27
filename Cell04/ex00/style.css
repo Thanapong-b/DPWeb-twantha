@@ -1,0 +1,294 @@
+:root {
+  --bg: #f4efe6;
+  --surface: #fffdf8;
+  --ink: #1f1c19;
+  --accent: #b93a32;
+  --line: #dfd6c7;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* ธีมแยกตามหน้า */
+.home-bg {
+  background: radial-gradient(circle at top, #fffaf0 0%, #ede3d2 55%, #dfd2bc 100%);
+}
+
+.theme-jp {
+  --bg: #eef2ec;
+  --surface: #fbfdfb;
+  --ink: #18221b;
+  --accent: #2f6f4e;
+  --line: #ced9cf;
+}
+
+.theme-th {
+  --bg: #f8efe4;
+  --surface: #fffaf3;
+  --ink: #2b1a12;
+  --accent: #b85d19;
+  --line: #e3cfb8;
+}
+
+/* หน้าแรก */
+.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-title {
+  padding: 2.2rem 1rem 1rem;
+  text-align: center;
+}
+
+.jp-kanji-badge {
+  display: inline-block;
+  padding: 0.25rem 0.85rem;
+  border-radius: 999px;
+  background: #e7dccb;
+  color: #5b2c22;
+}
+
+.jp-meta span {
+  padding: 0.2rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.8);
+  font-size: 0.85rem;
+}
+
+.sides {
+  flex: 1;
+  align-content: center;
+  padding: 1rem 1.25rem 2.5rem;
+}
+
+.side {
+  padding: 2.2rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  box-shadow: 0 12px 30px rgba(31, 28, 25, 0.07);
+  transition: transform 0.2s ease;
+}
+
+.side:hover {
+  transform: translateY(-4px);
+}
+
+.side-jp {
+  background: linear-gradient(180deg, #fbfdfb 0%, #e5efe8 100%);
+  border-color: #b7cbbd;
+}
+
+.side-th {
+  background: linear-gradient(180deg, #fffaf3 0%, #f5e3cc 100%);
+  border-color: #d8b892;
+}
+
+.jp-crest {
+  width: 4.8rem;
+  height: 4.8rem;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 2.2rem;
+}
+
+.side-name {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 800;
+}
+
+.jp-cta {
+  margin-top: 0.35rem;
+  padding: 0.5rem 1.3rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+}
+
+/* แถบนำทางและส่วนหัว */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 5%;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  color: var(--accent);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.brand span {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.1rem;
+}
+
+.nav-links a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.hero {
+  min-height: 54vh;
+  display: grid;
+  place-items: center;
+  padding: 3rem 1rem;
+  color: #fff;
+  text-align: center;
+  background-position: center;
+  background-size: cover;
+}
+
+.hero-jp {
+  background-image:
+    linear-gradient(rgba(20, 34, 25, 0.62), rgba(20, 34, 25, 0.72)),
+    url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80");
+}
+
+.hero-th {
+  background-image:
+    linear-gradient(rgba(43, 24, 14, 0.58), rgba(43, 24, 14, 0.72)),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80");
+}
+
+.btn-primary-jp {
+  display: inline-block;
+  padding: 0.75rem 1.8rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+}
+
+/* ตกแต่งเฉพาะหน้า twantha.html */
+.th-nav {
+  border-bottom-color: #d4a857;
+}
+
+.th-hero-frame {
+  padding: 3.5rem 1rem;
+}
+
+.th-hero-card {
+  max-width: 680px;
+  padding: 2.2rem 1.8rem;
+  border: 1px solid rgba(244, 214, 154, 0.45);
+  border-radius: 20px;
+  background: rgba(34, 18, 10, 0.68);
+}
+
+.th-tag {
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  padding: 0.2rem 0.75rem;
+  border-radius: 999px;
+  background: #e6b85c;
+  color: #241309;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.th-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 2px solid #d4a857;
+  padding-bottom: 0.6rem;
+}
+
+.th-card {
+  border-top: 4px solid #c98a2e;
+}
+
+.th-about {
+  border: 1px solid #d4a857;
+  background: linear-gradient(135deg, #2b180f 0%, #4a2716 100%);
+  color: #fff6e5;
+}
+
+.th-footer {
+  border-top: 3px solid #c98a2e;
+}
+
+/* การ์ดเมนู เรื่องของร้าน และส่วนท้าย */
+.food-card {
+  height: 100%;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.food-card img {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+}
+
+.food-card h3,
+.food-card p {
+  padding: 0 1rem;
+}
+
+.food-card h3 {
+  margin-top: 0.95rem;
+  font-size: 1.15rem;
+}
+
+.food-card p {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.about-box {
+  padding: 2.2rem 1.5rem;
+  border-radius: 18px;
+  background: var(--ink);
+  color: var(--bg);
+  text-align: center;
+}
+
+.site-footer {
+  padding: 2rem 1rem;
+  background: #171412;
+  color: #d8d0c5;
+  text-align: center;
+}
